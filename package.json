@@ -1,0 +1,15 @@
+{
+  "name": "hw7.1",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Roman V",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx cypress run"
+  },
+  "dependencies": {
+    "cypress": "^15.13.1"
+  }
+}
